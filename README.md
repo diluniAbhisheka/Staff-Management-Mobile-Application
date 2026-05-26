@@ -1,4 +1,4 @@
-# WMT_2026_Y2_S2_AI_02
+# Staff Management Mobile App
 
 Warehouse Management & Inventory Tracking System
 
